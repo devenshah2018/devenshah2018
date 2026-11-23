@@ -1,14 +1,28 @@
+# Deven Shah
 
+Software & AI engineering · Research at Boston University
 
-# About Me
-🚀 Co-founder & Software Engineer with 5+ years of experience building AI-driven, scalable systems that solve complex problems.<br><br>💡 My work spans Python, TypeScript, C#, Salesforce, Azure, and PostgreSQL, with a focus on transforming innovation into impact through deep learning, data analytics, and full-stack web solutions.<br><br>🎓 Currently pursuing my M.S. in Computer Science at Boston University, where I’m exploring the intersection of AI and cybersecurity.<br><br>🌱 I’m passionate about pushing the needle forward, creating solutions that scale, adapt, and last.
+I build applications, AI tools, and research software. My background includes
+co-founding Suno Analytics and engineering work at Accenture, Patelco, and NetApp.
 
-## 🌐 Socials:
-[![Portfolio](https://img.shields.io/badge/Website-000000?logo=About.me&logoColor=white)](https://deven-shah.com/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/deven-a-shah)
-[![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/20925978)
-[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/devenashah)
-[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/devenshah2018)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:devenshah2018@gmail.com)
+I’m completing my M.S. in Computer Science at Boston University, where I contribute
+to research in medical imaging and digital forensics. My public projects span
+local AI applications, MRI analysis, interactive algorithms, and programming tools.
+
+### Selected work
+
+- [Wardrobe Copilot](https://github.com/devenshah2018/wardrobe-copilot)
+  — Local outfit recommendations using FashionCLIP, Ollama, and a React interface.
+- [Knee MRI Analysis](https://github.com/devenshah2018/knee-mri-cartilage-analysis)
+  — Segmentation, cartilage measurement, manual-reference validation, and longitudinal analysis.
+- [Qode](https://github.com/devenshah2018/qode)
+  — A quantum circuit language with a C simulator and an interactive WebAssembly debugger.
+- [Breaking Dijkstra](https://github.com/devenshah2018/breaking-dijkstra)
+  — A visual shortest-path lab with execution traces, correctness checks, and benchmarks.
+
+[Portfolio](https://deven-shah.com/) ·
+[LinkedIn](https://www.linkedin.com/in/deven-a-shah/) ·
+[Research](https://deven-shah.com/#research) ·
+[Email](mailto:devenshah2018@gmail.com)
 
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=default)
